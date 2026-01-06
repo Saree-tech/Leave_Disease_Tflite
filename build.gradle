@@ -1,0 +1,7 @@
+// Root build.gradle.kts
+plugins {
+    // These aliases point to the versions defined in your libs.versions.toml
+    alias(libs.plugins.android.application) apply false
+    alias(libs.plugins.kotlin.android) apply false
+    alias(libs.plugins.kotlin.compose) apply false
+}
